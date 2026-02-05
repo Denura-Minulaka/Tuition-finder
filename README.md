@@ -5,7 +5,7 @@ A **microservices-based web application** designed to connect students with tuto
 ---
 
 ## Project Overview
-The Tuition Finder System allows students to search for tuition classes, teachers to manage tution classes and ect. It is built using a **microservices architecture**, with each service handling a specific functionality.
+The Tuition Finder System allows students to search for tuition classes, while teachers can manage classes and interact with students. It is built using a **microservices architecture**, with each service handling a specific functionality.
 
 - **Frontend:** React (TypeScript)  
 - **Backend Services:** Java + Spring Boot  
@@ -35,25 +35,15 @@ The Tuition Finder System allows students to search for tuition classes, teacher
 ---
 
 ## Key Features
-- User authentication and profile management for teachers and students  
+- Implemented **secure authentication** with JWT tokens and BCrypt password hashing using Spring Boot Security  
+- Developed a **Spring Boot microservices system** for managing teachers, students, classes, and comments  
+- Built **RESTful APIs** for backend communication and frontend integration  
 - Tuition class listings with search and filter functionality  
 - Class feedback and comment system  
 - Microservices architecture for scalability and maintainability  
 
 ---
 
-## How to Run
-1. Clone each backend microservice repository.  
-2. Configure database connections for each service.  
-3. Start each microservice individually (ports configured in each repo).  
-4. Clone and run the frontend application.  
-5. Access the system at `http://localhost:3000`.  
-
----
-
 ## Project Type
 - **Type:** Individual Project  
 - **Contribution:** Developed all backend microservices and connected frontend application  
-
----
-
